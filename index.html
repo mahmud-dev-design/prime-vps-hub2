@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#080d1d"><title>PRIME VPS HUB</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+<div class="app-shell">
+<header class="topbar"><div class="brand"><div class="brand-icon">P</div><div><b>PRIME VPS HUB</b><small>Premium Cloud Platform</small></div></div><button class="avatar" id="profileBtn">●</button></header>
+<main>
+<section class="hero"><div class="hero-glow"></div><div class="eyebrow">YOUR CLOUD. YOUR CONTROL.</div><h1>Powerful VPS.<br><span>Limitless Possibilities.</span></h1><p>Launch and manage your cloud servers from one place.</p><div class="hero-actions"><button class="btn primary" data-view="packages">Explore VPS <span>↗</span></button><button class="btn ghost" data-view="servers">My Servers</button></div><div class="hero-art"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="server-cube"><div class="cube-top"></div><div class="cube-front"><i></i><i></i><i></i></div></div><div class="spark s1">✦</div><div class="spark s2">✧</div></div></section>
+<section class="stats"><div class="stat-card"><span class="stat-icon">▣</span><div><small>My Servers</small><b id="serverCount">—</b></div></div><div class="stat-card"><span class="stat-icon purple">◈</span><div><small>Account</small><b id="accountState">Connected</b></div></div></section>
+<section class="section" id="packagesView"><div class="section-head"><div><div class="eyebrow">CHOOSE YOUR POWER</div><h2>VPS Packages</h2></div><button class="text-btn" id="reloadPackages">Refresh ↻</button></div><div id="packages" class="package-list"><div class="loading">Loading packages…</div></div></section>
+<section class="section hidden" id="serversView"><div class="section-head"><div><div class="eyebrow">YOUR INFRASTRUCTURE</div><h2>My Servers</h2></div><button class="text-btn" data-view="packages">+ Buy VPS</button></div><div id="servers" class="package-list"><div class="loading">Loading servers…</div></div></section>
+<section class="section hidden" id="ordersView"><div class="section-head"><div><div class="eyebrow">PAYMENT ACTIVITY</div><h2>My Orders</h2></div></div><div id="orders" class="package-list"></div></section>
+</main>
+<nav class="bottom-nav"><button class="nav-item active" data-view="packages"><span>⌂</span>Home</button><button class="nav-item" data-view="servers"><span>▣</span>My VPS</button><button class="nav-item" data-view="orders"><span>◷</span>Orders</button></nav>
+</div>
+<div class="modal-backdrop hidden" id="modal"><div class="modal"><button class="modal-close" id="closeModal">×</button><div class="eyebrow">SECURE CHECKOUT</div><h2>Complete your order</h2><p id="selectedPackage" class="muted"></p><label>Your name<input id="customerName" maxlength="120" placeholder="Full name"></label><label>Email address<input id="customerEmail" type="email" maxlength="180" placeholder="name@example.com"></label><button class="btn primary full" id="payBtn">Continue to Payment <span>↗</span></button><small class="fineprint">Payment is verified securely on our server before VPS provisioning.</small></div></div>
+<div class="toast" id="toast"></div>
+<script src="/static/app.js"></script>
+</body></html>

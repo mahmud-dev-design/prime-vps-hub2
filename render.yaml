@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: prime-vps-hub
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11
+      - key: DATABASE_URL
+        sync: false
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_WEBHOOK_SECRET
+        generateValue: true
+      - key: MINI_APP_URL
+        sync: false
+      - key: PUBLIC_BASE_URL
+        sync: false
+      - key: ADMIN_KEY
+        generateValue: true
+      - key: KIDSVPS_API_KEY
+        sync: false
+      - key: FREEPAY_API_KEY
+        sync: false
+      - key: FREEPAY_SECRET_KEY
+        sync: false
+      - key: FREEPAY_BRAND_KEY
+        sync: false
